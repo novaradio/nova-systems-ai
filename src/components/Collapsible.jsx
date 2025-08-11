@@ -1,0 +1,3 @@
+import React from "react";
+export function Collapsible({title,children,defaultOpen=false}){const[open,setOpen]=React.useState(defaultOpen);
+return(<div><button className="btn" onClick={()=>setOpen(o=>!o)}><span style={{display:"flex",gap:10,alignItems:"center"}}>{title}</span><span style={{transform:`rotate(${open?90:0}deg)`,transition:"transform .25s"}}>▶</span></button>{open&&<div className="card">{children}</div>}</div>);}
