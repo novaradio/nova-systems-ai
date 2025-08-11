@@ -1,0 +1,15 @@
+{
+  "feeds": [
+    "https://www.misionesonline.net/feed/",
+    "https://primeraedicion.com.ar/nota/feed/",
+    "https://economis.com.ar/feed/",
+    "https://www.elterritorio.com.ar/rss",
+    "https://www.lanacion.com.ar/rss/politica/",
+    "https://www.pagina12.com.ar/rss/portada"
+  ],
+  "keywords": {
+    "fx-001": ["ficha limpia","inhabilitación","antecedentes"],
+    "fx-002": ["aduana paralela","rentas","contrabando"],
+    "fx-003": ["ajuste","recortes","tarifas","insensibilidad"]
+  }
+}
