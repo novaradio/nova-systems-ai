@@ -286,8 +286,8 @@ class DAMI3Tester:
 
 def main():
     """Main test runner"""
-    # Use the actual server URL (port 5173 as mentioned in requirements)
-    tester = DAMI3Tester("http://localhost:5173")
+    # Use the actual server URL (port 5175 as running)
+    tester = DAMI3Tester("http://localhost:5175")
     return tester.run_all_tests()
 
 if __name__ == "__main__":
